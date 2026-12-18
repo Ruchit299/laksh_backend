@@ -1,0 +1,16 @@
+# Developer / CI additions on top of requirements.lock (tests, migrations). Not installed in the runtime image.
+-r requirements.lock
+alembic==1.20.1
+Mako==1.4.3
+MarkupSafe==3.0.4
+pytest==9.2.0
+pytest-cov==7.1.0
+coverage==7.17.3
+iniconfig==2.3.1
+pluggy==1.7.0
+Pygments==2.21.0
+hypothesis==6.170.15
+sortedcontainers==2.4.0
+freezegun==1.5.5
+psutil==7.2.2
+colorama==0.4.6
